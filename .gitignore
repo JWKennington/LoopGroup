@@ -1,0 +1,35 @@
+# -- Lean 4 / Lake Build Artifacts --
+# The primary build directory for Lake
+.lake/
+build/
+
+# Downloaded dependencies (Mathlib, etc.)
+lake-packages/
+
+# -- System / OS --
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# -- Editors & IDEs --
+# VS Code (The standard for Lean)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains (PyCharm, IntelliJ)
+.idea/
+*.iml
+*.iws
+
+# -- Compilation Intermediates (if built manually) --
+*.olean
+*.ilean
+*.c
+*.o
+*.so
+*.dylib
+*.dll
